@@ -26,7 +26,7 @@ Controls
 - Right arrow: re-enter wind
 - Up arrow: change angle (Shot Angle mode)
 - CLEAR: exit Field Guide
-- -1 / 0: cancel or go back at prompts
+- "-1" / "0": cancel or go back at prompts
 
 Disclaimers
 - Firearm safety is your responsibility. Follow the basic firearm safety rules, know your target and what is beyond it, and follow all applicable laws.
