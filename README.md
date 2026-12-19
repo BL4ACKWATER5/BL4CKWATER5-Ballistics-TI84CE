@@ -1,24 +1,34 @@
-# BL4KWTR5 Ballistics (TI-84 Plus CE)
+BL4CKWATER5 BALLISTICS 
+Created by STILLW4TER5 | MIT License
 
-Multi-caliber rifle ballistics calculator written in TI-84 Plus CE TI-BASIC, featuring a custom color splash screen, preset cartridges, custom rifle setup, single-shot/angle/moving-lead solvers, stepped range tables, and a 4-page field guide.
+Self-contained TI-BASIC ballistics and DOPE calculator built for 2015/2016 TI-84 Plus CE calculators (also works on newer CE and CE Python models). Runs from a single file with no extra picture files or apps required.
 
-## Requirements
-- **Hardware:** TI-84 Plus CE (color OS; uses CE color/style parameters in `Line(`, `Circle(`, `TextColor(`)
-- **Transfer Tool:** TI Connect CE (or TILP)
+Compatibility
+- Supported: TI-84 Plus CE and CE Python (color 26x10 screen, 8-9 item menus)
+- Not supported: monochrome TI-83, TI-84 Plus, or Silver Edition
 
-## Features
-- **Preset Cartridges:** Rimfire/AR-15 (`.22 LR SV/HV`, `.223 Rem 55/77gr`, `.300 BLK 110/220gr`), Short Action/Brush (`7.62x39`, `.30-30`, `.243 Win`, `6.5 CM`, `.308 Win`), and Long Action/Magnum (`.270 Win`, `.30-06`, `7mm Rem Mag`, `.300 WM`).
-- **Custom Rifle Profile:** Enter custom muzzle velocity (`V`), G1 BC (`B`), sight height (`H`), and zero range (`Z`).
-- **Solvers:** Single Shot, Shot Angle (slant range + preset/custom degrees), Moving Lead, and Stepped Range Table.
-- **Field Guide:** 4-page quick reference (mach regimes, MOA/MIL clicks, clock wind angles, hold/dial rules, slope & lead cues).
+Features
+- 15 rifle presets plus a custom profile (Rimfire/AR-15, Short Action/Brush, Long Action/Magnum) with editable zero range and sight height
+- 4 firing modes: Single Shot, Shot Angle (10-60 deg presets or custom 0-89 deg), Moving Lead, and paged Range Table
+- Atmosphere (ENV) solver using Mach-scaled piecewise G1 drag, air density ratio, and speed of sound for altitude (0-20,000 ft) and temp (-60F to 140F)
+- 4-page Field Guide covering speed status, clicks, wind clock angles, shot angles, and moving leads (press CLEAR to exit from any page)
 
-## Installation
-1. Connect your TI-84 Plus CE via USB and open **TI Connect CE**.
-2. Send `dist/BL4KWTR5.8xp` to Calculator RAM (or Archive, then run from RAM if needed).
-3. Run `prgmBL4KWTR5` from the Home screen.
+Install
+1. Pre-compiled .8xp (easiest): Drag the .8xp file from dist/ onto your calculator in TI Connect CE Calculator Explorer.
+2. From source (.txt): Open blackwater_ballistics_v5.txt in Notepad or plain-text TextEdit, paste into a new program in TI Connect CE Program Editor (8-character max name, like BWBALLIS), check that →, ≤, ≥, ≠, and θ step as single tokens, and send it to your calculator.
 
-## Variable Usage & Notes
-The program modifies global TI-BASIC variables (`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`, `O`, `P`, `Q`, `R`, `S`, `T`, `U`, `V`, `W`, `X`, `Y`, `Z`, `Str1`) and graph window settings (`Xmin`/`Xmax`/`Ymin`/`Ymax`, `Degree`, `Func`). Back up existing data before running.
+Use QUIT from the main menu to restore your default graph settings (AxesOn, FnOn, ZStandard, and background).
 
-## Disclaimer
-For educational, physics, and preliminary range-estimation use only. Ballistic drag curves, atmospheric assumptions, and zero approximations may diverge from actual flight; always verify DOPE with a chronograph and live-fire range testing, and follow all applicable laws and firearm safety rules.
+Controls
+- ENTER: select / return to menu
+- Left arrow: back to range setup
+- Right arrow: re-enter wind
+- Up arrow: change angle (Shot Angle mode)
+- CLEAR: exit Field Guide
+- -1 / 0: cancel or go back at prompts
+
+Disclaimers
+- Firearm safety is your responsibility. Follow the basic firearm safety rules, know your target and what is beyond it, and follow all applicable laws.
+- Preset velocities, BCs, and zeros are just starting references. Always verify your own chronograph data, zero, and DOPE on target before hunting or competing.
+- This uses a piecewise G1 drag model with wind-lag drift and the Improved Rifleman's Rule. It does not account for spin drift or Coriolis effect.
+- Provided as is under the MIT License for reference and educational use, with no warranty or liability.
