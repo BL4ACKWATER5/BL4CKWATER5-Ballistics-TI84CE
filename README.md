@@ -8,7 +8,8 @@ Compatibility
 - Not supported: monochrome TI-83, TI-84 Plus, or Silver Edition
 
 Features
-- 15 rifle presets plus a custom profile (Rimfire/AR-15, Short Action/Brush, Long Action/Magnum) with editable zero range and sight height
+- 15 rifle presets plus a custom profile (Rimfire/AR-15, Short Action/Brush, Long Action/Magnum) with editable zero range and sight height.
+- .22 LR, .22 WMR, .17 HMR, 5.56 NATO / .223 Rem, .300 BLK, .243 Win, 6.5 Creedmoor, .308 Win, .350 Legend, .45-70 Gov't, .270 Win, .30-06 Springfield, 7mm Rem Mag, .300 Win Mag, .338 Lapua Mag, Custom
 - 4 firing modes: Single Shot, Shot Angle (10-60 deg presets or custom 0-89 deg), Moving Lead, and paged Range Table
 - Atmosphere (ENV) solver using Mach-scaled piecewise G1 drag, air density ratio, and speed of sound for altitude (0-20,000 ft) and temp (-60F to 140F)
 - 4-page Field Guide covering speed status, clicks, wind clock angles, shot angles, and moving leads (press CLEAR to exit from any page)
